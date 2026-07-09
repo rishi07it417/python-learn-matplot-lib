@@ -1,12 +1,16 @@
 # This is a sample Python script.
+import subprocess
 
 # Press Shift+F10 to execute it or replace it with your code.
 # Press Double Shift to search everywhere for classes, files, tool windows, actions, and settings.
 
-
+# run files plot.py, barChar.py, piePlot.py, piePlotMultiple.py
 def print_hi(name):
-    # Use a breakpoint in the code line below to debug your script.
-    print(f'Hi, {name}')  # Press Ctrl+F8 to toggle the breakpoint.
+    subprocess.run(["python", "plot.py"])
+    subprocess.run(["python", "barChar.py"])
+    subprocess.run(["python", "piePlot.py"])
+    subprocess.run(["python", "piePlotMultiple.py"])
+
 
 
 # Press the green button in the gutter to run the script.
